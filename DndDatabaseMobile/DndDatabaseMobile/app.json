@@ -27,15 +27,6 @@
     },
     "plugins": [
       "expo-dev-client",
-      "react-native-nitro-google-signin",
-      [
-        "expo-build-properties",
-        {
-          "ios": {
-            "enableSceneSupport": true
-          }
-        }
-      ],
       "expo-router",
       [
         "expo-splash-screen",
@@ -46,7 +37,9 @@
         }
       ],
       "expo-web-browser",
-      "expo-image"
+      "expo-image",
+      "expo-font",
+      "expo-status-bar"
     ],
     "experiments": {
       "typedRoutes": true,
@@ -54,7 +47,6 @@
     },
     "extra": {
       "router": {},
-
       "eas": {
         "projectId": "2952e50a-a1ec-41cb-ba94-3ec06149922c"
       }
