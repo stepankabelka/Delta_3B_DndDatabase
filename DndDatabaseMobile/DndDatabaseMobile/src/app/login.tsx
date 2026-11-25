@@ -8,7 +8,7 @@ export default function Login() {
     <View style={styles.container}>
       <Text style={styles.text}>DnD Database</Text>
       <GoogleSignInButton
-        disabled
+        disabled={false}
         colorScheme="light"
         size="standard"
         signInBehavior="credentialManager"
