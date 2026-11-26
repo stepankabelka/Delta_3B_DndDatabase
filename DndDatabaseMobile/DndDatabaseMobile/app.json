@@ -26,6 +26,7 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
+      "@react-native-firebase/app",
       "expo-dev-client",
       "expo-router",
       [
@@ -39,7 +40,9 @@
       "expo-web-browser",
       "expo-image",
       "expo-font",
-      "expo-status-bar"
+      "expo-status-bar",
+      "@react-native-firebase/auth",
+      "@react-native-firebase/crashlytics"
     ],
     "experiments": {
       "typedRoutes": true,
